@@ -1,0 +1,156 @@
+{
+  "checks": [
+    {
+      "dataset": "raisin",
+      "seed": 0,
+      "rows": 93,
+      "partition_sizes": [
+        540,
+        180,
+        180
+      ]
+    },
+    {
+      "dataset": "raisin",
+      "seed": 1,
+      "rows": 93,
+      "partition_sizes": [
+        540,
+        180,
+        180
+      ]
+    },
+    {
+      "dataset": "raisin",
+      "seed": 2,
+      "rows": 93,
+      "partition_sizes": [
+        540,
+        180,
+        180
+      ]
+    },
+    {
+      "dataset": "raisin",
+      "seed": 3,
+      "rows": 93,
+      "partition_sizes": [
+        540,
+        180,
+        180
+      ]
+    },
+    {
+      "dataset": "raisin",
+      "seed": 4,
+      "rows": 93,
+      "partition_sizes": [
+        540,
+        180,
+        180
+      ]
+    },
+    {
+      "dataset": "voting",
+      "seed": 0,
+      "rows": 93,
+      "partition_sizes": [
+        261,
+        87,
+        87
+      ]
+    },
+    {
+      "dataset": "voting",
+      "seed": 1,
+      "rows": 93,
+      "partition_sizes": [
+        261,
+        87,
+        87
+      ]
+    },
+    {
+      "dataset": "voting",
+      "seed": 2,
+      "rows": 93,
+      "partition_sizes": [
+        261,
+        87,
+        87
+      ]
+    },
+    {
+      "dataset": "voting",
+      "seed": 3,
+      "rows": 93,
+      "partition_sizes": [
+        261,
+        87,
+        87
+      ]
+    },
+    {
+      "dataset": "voting",
+      "seed": 4,
+      "rows": 93,
+      "partition_sizes": [
+        261,
+        87,
+        87
+      ]
+    },
+    {
+      "dataset": "german",
+      "seed": 0,
+      "rows": 93,
+      "partition_sizes": [
+        600,
+        200,
+        200
+      ]
+    },
+    {
+      "dataset": "german",
+      "seed": 1,
+      "rows": 93,
+      "partition_sizes": [
+        600,
+        200,
+        200
+      ]
+    },
+    {
+      "dataset": "german",
+      "seed": 2,
+      "rows": 93,
+      "partition_sizes": [
+        600,
+        200,
+        200
+      ]
+    },
+    {
+      "dataset": "german",
+      "seed": 3,
+      "rows": 93,
+      "partition_sizes": [
+        600,
+        200,
+        200
+      ]
+    },
+    {
+      "dataset": "german",
+      "seed": 4,
+      "rows": 93,
+      "partition_sizes": [
+        600,
+        200,
+        200
+      ]
+    }
+  ],
+  "rows": 1395,
+  "source_sha256": "f552d5b9924d41087bf98aedf368e430a5851eb6113c1aa73c4a39da4f320095"
+}

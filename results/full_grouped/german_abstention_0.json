@@ -1,0 +1,27 @@
+[
+  {
+    "threshold": 0,
+    "coverage": 1.0,
+    "accepted_macro_f1": 0.5062370062370062
+  },
+  {
+    "threshold": 0.1,
+    "coverage": 1.0,
+    "accepted_macro_f1": 0.5062370062370062
+  },
+  {
+    "threshold": 0.2,
+    "coverage": 0.62,
+    "accepted_macro_f1": 0.4791905307369225
+  },
+  {
+    "threshold": 0.3,
+    "coverage": 0.55,
+    "accepted_macro_f1": 0.48800572860723235
+  },
+  {
+    "threshold": 0.4,
+    "coverage": 0.55,
+    "accepted_macro_f1": 0.48800572860723235
+  }
+]

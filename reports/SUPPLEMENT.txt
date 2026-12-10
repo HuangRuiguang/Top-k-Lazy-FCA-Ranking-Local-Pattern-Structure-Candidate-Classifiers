@@ -1,0 +1,49 @@
+Supplementary analyses
+
+I added these comparisons after reviewing the test results. All models used the same five splits. I fitted each model on the training records and used the validation set to choose its settings.
+
+1. Baseline selection
+The largest change was for the decision tree on German Credit. Its mean test Macro-F1 rose from 0.596 to 0.630. On Voting, logistic regression fell from 0.952 to 0.945.
+
+I compared four settings per baseline and 89 FCA configurations. When validation scores tied, I kept the first setting in the grid. Each arrow runs from the fixed setting to the validation-selected setting. Values are means ± sample standard deviations.
+
+Raisin
+logistic: 0.857 ± 0.028 → 0.852 ± 0.028
+tree: 0.836 ± 0.021 → 0.837 ± 0.020
+knn: 0.845 ± 0.019 → 0.844 ± 0.023
+forest: 0.849 ± 0.007 → 0.851 ± 0.005
+Validation-selected FCA: 0.827 ± 0.034
+
+Voting
+logistic: 0.952 ± 0.025 → 0.945 ± 0.022
+tree: 0.938 ± 0.010 → 0.942 ± 0.010
+knn: 0.914 ± 0.020 → 0.918 ± 0.018
+forest: 0.947 ± 0.025 → 0.945 ± 0.023
+Validation-selected FCA: 0.917 ± 0.013
+
+German Credit
+logistic: 0.675 ± 0.039 → 0.677 ± 0.038
+tree: 0.596 ± 0.051 → 0.630 ± 0.021
+knn: 0.618 ± 0.039 → 0.612 ± 0.054
+forest: 0.656 ± 0.037 → 0.650 ± 0.032
+Validation-selected FCA: 0.570 ± 0.048
+
+2. Unknown votes
+Separate validation searches over the same 89 configurations gave a mean test Macro-F1 of 0.917 ± 0.013 for both omission and explicit encoding. Baselines used one-hot encoding with a separate category for unknown votes. FCA represented these votes as attributes in the explicit setting.
+
+3. Sensitivity to training order
+For each split, the first 20 test cases were evaluated under three permutations of the training records. Each dataset and ranking method yielded 300 paired comparisons with a shared pool and k = 5. Repeated queries make these comparisons dependent.
+
+Dataset/method | Prediction change rate | Mean top-5 Jaccard | Fraction of candidates with zero base score
+german/precision | 33.33% | 0.000 | 0.00%
+german/proposed | 0.00% | 1.000 | 7.50%
+raisin/precision | 18.00% | 0.004 | 0.00%
+raisin/proposed | 0.00% | 1.000 | 22.94%
+voting/precision | 2.67% | 0.073 | 0.00%
+voting/proposed | 0.00% | 0.996 | 34.12%
+
+With precision ranking, changing the training order changed one in three predictions on German Credit. Tied rules enter the selection in the order they appear. With the proposed score, all predictions stayed the same, even on Voting, where the selected rules occasionally differed (mean Jaccard 0.996). The last column counts zero scores before selection.
+
+Run from the project root
+python -m analysis.diagnostics
+python -m analysis.audit_current

@@ -1,0 +1,36 @@
+Test Macro-F1 across five splits
+
+Validation Macro-F1 determined the choice among 89 FCA configurations and four settings per baseline.
+The supplementary comparisons were designed after test results had been reviewed.
+Baseline timing includes the validation search. FCA timing covers candidate generation, selection and voting on test queries.
+
+raisin
+Validation-selected FCA: 0.827 ± 0.034
+logistic: 0.852 ± 0.028
+tree: 0.837 ± 0.020
+knn: 0.844 ± 0.023
+forest: 0.851 ± 0.005
+voting
+Validation-selected FCA: 0.917 ± 0.013
+logistic: 0.945 ± 0.022
+tree: 0.942 ± 0.010
+knn: 0.918 ± 0.018
+forest: 0.945 ± 0.023
+german
+Validation-selected FCA: 0.570 ± 0.048
+logistic: 0.677 ± 0.038
+tree: 0.630 ± 0.021
+knn: 0.612 ± 0.054
+forest: 0.650 ± 0.032
+
+Voting with explicit unknown votes, validation-selected FCA: 0.917 ± 0.013
+FCA uses attribute sets. The baselines use one-hot encoding.
+
+Training order: shared pool, k = 5, 20 queries per split and three permutations
+german/precision: prediction change rate=33.33%, mean top-5 Jaccard=0.000
+german/proposed: prediction change rate=0.00%, mean top-5 Jaccard=1.000
+raisin/precision: prediction change rate=18.00%, mean top-5 Jaccard=0.004
+raisin/proposed: prediction change rate=0.00%, mean top-5 Jaccard=1.000
+voting/precision: prediction change rate=2.67%, mean top-5 Jaccard=0.073
+voting/proposed: prediction change rate=0.00%, mean top-5 Jaccard=0.996
+Ties are resolved in candidate order. Each query appears in three paired comparisons.

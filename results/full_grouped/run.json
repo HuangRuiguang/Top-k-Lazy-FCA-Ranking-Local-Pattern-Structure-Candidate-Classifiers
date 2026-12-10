@@ -1,0 +1,74 @@
+{
+  "quick": false,
+  "seeds": 5,
+  "split": "grouped",
+  "datasets": [
+    "raisin",
+    "voting",
+    "german"
+  ],
+  "baseline_selection": "validation_macro_f1",
+  "baseline_grids": {
+    "logistic": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "tree": [
+      {
+        "max_depth": 3
+      },
+      {
+        "max_depth": 5
+      },
+      {
+        "max_depth": 10
+      },
+      {
+        "max_depth": null
+      }
+    ],
+    "knn": [
+      {
+        "n_neighbors": 3
+      },
+      {
+        "n_neighbors": 5
+      },
+      {
+        "n_neighbors": 9
+      },
+      {
+        "n_neighbors": 15
+      }
+    ],
+    "forest": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 3
+      },
+      {
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      {
+        "max_depth": 10,
+        "min_samples_leaf": 3
+      }
+    ]
+  },
+  "exploratory": true
+}

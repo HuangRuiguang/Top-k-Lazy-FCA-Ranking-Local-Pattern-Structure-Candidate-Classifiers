@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "raisin",
+    "query_id": 538,
+    "train_size": 100,
+    "reference_seconds": 0.029400700001133373,
+    "vectorized_seconds": 0.003984000000855303,
+    "speedup": 7.379693773800576
+  },
+  {
+    "dataset": "raisin",
+    "query_id": 879,
+    "train_size": 100,
+    "reference_seconds": 0.030096899999989546,
+    "vectorized_seconds": 0.003775099999984377,
+    "speedup": 7.972477550293793
+  },
+  {
+    "dataset": "raisin",
+    "query_id": 527,
+    "train_size": 100,
+    "reference_seconds": 0.028159199999208795,
+    "vectorized_seconds": 0.0037682000001950655,
+    "speedup": 7.47285175886394
+  },
+  {
+    "dataset": "raisin",
+    "query_id": 365,
+    "train_size": 100,
+    "reference_seconds": 0.03199469999890425,
+    "vectorized_seconds": 0.003623499998866464,
+    "speedup": 8.829777841565647
+  },
+  {
+    "dataset": "raisin",
+    "query_id": 881,
+    "train_size": 100,
+    "reference_seconds": 0.02882330000102229,
+    "vectorized_seconds": 0.0037210000009508803,
+    "speedup": 7.746116633608347
+  },
+  {
+    "dataset": "voting",
+    "query_id": 414,
+    "train_size": 100,
+    "reference_seconds": 0.046225100000810926,
+    "vectorized_seconds": 0.0029412999992928235,
+    "speedup": 15.715873937349071
+  },
+  {
+    "dataset": "voting",
+    "query_id": 64,
+    "train_size": 100,
+    "reference_seconds": 0.04587519999950018,
+    "vectorized_seconds": 0.0028929000000061933,
+    "speedup": 15.857858895710867
+  },
+  {
+    "dataset": "voting",
+    "query_id": 380,
+    "train_size": 100,
+    "reference_seconds": 0.04418939999959548,
+    "vectorized_seconds": 0.0026918999992631143,
+    "speedup": 16.415691523344837
+  },
+  {
+    "dataset": "voting",
+    "query_id": 319,
+    "train_size": 100,
+    "reference_seconds": 0.07000069999958214,
+    "vectorized_seconds": 0.004838000000745524,
+    "speedup": 14.468933441255727
+  },
+  {
+    "dataset": "voting",
+    "query_id": 431,
+    "train_size": 100,
+    "reference_seconds": 0.08914530000038212,
+    "vectorized_seconds": 0.006616699998630793,
+    "speedup": 13.472773439755338
+  },
+  {
+    "dataset": "german",
+    "query_id": 797,
+    "train_size": 100,
+    "reference_seconds": 0.05988029999934952,
+    "vectorized_seconds": 0.008440300000074785,
+    "speedup": 7.094570098079328
+  },
+  {
+    "dataset": "german",
+    "query_id": 180,
+    "train_size": 100,
+    "reference_seconds": 0.04739110000082292,
+    "vectorized_seconds": 0.0050580000006448245,
+    "speedup": 9.369533411384186
+  },
+  {
+    "dataset": "german",
+    "query_id": 152,
+    "train_size": 100,
+    "reference_seconds": 0.034795999999914784,
+    "vectorized_seconds": 0.006986799999140203,
+    "speedup": 4.98024846914135
+  },
+  {
+    "dataset": "german",
+    "query_id": 38,
+    "train_size": 100,
+    "reference_seconds": 0.03254720000040834,
+    "vectorized_seconds": 0.004760499999974854,
+    "speedup": 6.836928894145627
+  },
+  {
+    "dataset": "german",
+    "query_id": 946,
+    "train_size": 100,
+    "reference_seconds": 0.02740099999937229,
+    "vectorized_seconds": 0.0047522000004391884,
+    "speedup": 5.765961027911271
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "status": "Exploratory analysis; exploratory after prior test inspection; validation-selected baselines",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "splits": "Exact saved train/validation/test arrays; no refit on validation.",
+  "baseline_grids": {
+    "logistic": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "tree": [
+      {
+        "max_depth": 3
+      },
+      {
+        "max_depth": 5
+      },
+      {
+        "max_depth": 10
+      },
+      {
+        "max_depth": null
+      }
+    ],
+    "knn": [
+      {
+        "n_neighbors": 3
+      },
+      {
+        "n_neighbors": 5
+      },
+      {
+        "n_neighbors": 9
+      },
+      {
+        "n_neighbors": 15
+      }
+    ],
+    "forest": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 3
+      },
+      {
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      {
+        "max_depth": 10,
+        "min_samples_leaf": 3
+      }
+    ]
+  },
+  "selection": "Validation Macro-F1 only; grid order breaks ties.",
+  "order": "First 20 test queries; original order plus three fixed permutations; no labels used to select queries.",
+  "voting": "Explicit unknown tokens; same 89 configurations, splits and voting as main experiment.",
+  "uncertainty": "Report sample SD; repeated splits and permutation rows are dependent.",
+  "python": "3.12.16",
+  "sklearn": "1.9.1",
+  "frozen_inputs": {
+    "german_split_0.npz": "58729ca71b8de229d3781dd08ff92b99e0395740bdb445d9639300f67505fd53",
+    "german_split_1.npz": "54642c3a17abb6e8f0d6f2b12c6271e6a21b61f91a94c0f7199dec0386fec8e5",
+    "german_split_2.npz": "d94e0ab1ed16c52ace533c6c39dbe6b9cc65ad2040d07f6fc8e2f1ea5b689ef9",
+    "german_split_3.npz": "f4af220c23e6d2792389eaa7c27012d86ec26877e929a79afd6e481933f358c1",
+    "german_split_4.npz": "dca38be3f69ee234611b24e4067ecf2f633547fc907001cbbd1ef974c00ce9d9",
+    "raisin_split_0.npz": "fc55075c6014adf2a8efc06bfe2956eb4c0951f4d5f3f800930ed3233ebe66fa",
+    "raisin_split_1.npz": "5ab4c9cfd38f57a7a86215722b279afa9c11ccf3efc6889817a8f3b7a60bbb0c",
+    "raisin_split_2.npz": "9f26a82c474134f615b60dc7cdb15a0033a9681a7058900d9bbe4c866c914fbb",
+    "raisin_split_3.npz": "9e714baa97d54bb69d8ddedfc30ae6f9dfa67280e579cb7f60c28463790c2906",
+    "raisin_split_4.npz": "66dd97fc6fc42e33b2b5bfc53ccfe51cd17b6c8ce6713c5a4d69c928251e1cdf",
+    "voting_split_0.npz": "7b90ece7dba726330f50f188d983f3e610370e7d7187b3557b3badc31c8fc1f8",
+    "voting_split_1.npz": "6e8129a3361e72101d77906cb6f7ea60b86becd87a56609c86b811abbf625997",
+    "voting_split_2.npz": "ecc0e18a610505c9236d68dacfd2868bd2c354ee1dda2ad52b4ff3fa19b454fd",
+    "voting_split_3.npz": "a76cb8a0b9b834a07d68707147f7dc7e7851c3e2b3a037cd56d99ec98f78d1a0",
+    "voting_split_4.npz": "8bd50f1e0c0db22e01567d44e2786bba6af6a074066a0d78fa093c4e84b81a4e"
+  },
+  "report_status": "Existing reports intentionally preserved and may contain historical baseline scores."
+}

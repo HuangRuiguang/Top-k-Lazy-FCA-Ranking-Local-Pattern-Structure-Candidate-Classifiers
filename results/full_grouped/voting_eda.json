@@ -1,0 +1,28 @@
+{
+  "rows": 435,
+  "features": 16,
+  "numeric": [],
+  "class_counts": [
+    267,
+    168
+  ],
+  "unknown_counts": {
+    "vote_01": 12,
+    "vote_02": 48,
+    "vote_03": 11,
+    "vote_04": 11,
+    "vote_05": 15,
+    "vote_06": 11,
+    "vote_07": 14,
+    "vote_08": 15,
+    "vote_09": 22,
+    "vote_10": 7,
+    "vote_11": 21,
+    "vote_12": 31,
+    "vote_13": 25,
+    "vote_14": 17,
+    "vote_15": 28,
+    "vote_16": 104
+  },
+  "numeric_summary": {}
+}

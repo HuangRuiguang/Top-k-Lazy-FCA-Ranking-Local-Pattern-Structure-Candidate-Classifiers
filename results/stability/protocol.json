@@ -1,0 +1,13 @@
+{
+  "holdout_seed": 2026,
+  "query_count": 10,
+  "training_group_fraction": 0.8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "note": "Spearman compares base scores on identical descriptions shared by two pools; proposed greedy diversity order is assessed by top-5 Jaccard, not Spearman. Pairs are dependent. No significance claim."
+}

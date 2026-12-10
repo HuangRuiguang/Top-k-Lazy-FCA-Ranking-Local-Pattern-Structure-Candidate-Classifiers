@@ -1,0 +1,8 @@
+feature,representation,dtype,missing_full,unique_training
+Area,interval,int64,0,540
+MajorAxisLength,interval,float64,0,540
+MinorAxisLength,interval,float64,0,540
+Eccentricity,interval,float64,0,540
+ConvexArea,interval,int64,0,538
+Extent,interval,float64,0,540
+Perimeter,interval,float64,0,540

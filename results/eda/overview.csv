@@ -1,0 +1,4 @@
+dataset,rows,features,numeric,categorical,class_0,class_1,missing_cells,duplicate_feature_rows,duplicate_labeled_rows,conflicting_feature_groups,train,validation,test,ordinary_train_test_shared_feature_patterns,grouped_train_test_shared_feature_patterns
+raisin,900,7,7,0,450,450,0,0,0,0,540,180,180,0,0
+voting,435,16,0,16,267,168,392,93,93,0,261,87,87,14,0
+german,1000,20,7,13,700,300,0,0,0,0,600,200,200,0,0

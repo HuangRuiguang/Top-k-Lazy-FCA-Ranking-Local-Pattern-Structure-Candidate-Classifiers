@@ -1,0 +1,17 @@
+feature,representation,dtype,missing_full,unique_training
+vote_01,token,object,12,3
+vote_02,token,object,48,3
+vote_03,token,object,11,3
+vote_04,token,object,11,3
+vote_05,token,object,15,3
+vote_06,token,object,11,3
+vote_07,token,object,14,3
+vote_08,token,object,15,3
+vote_09,token,object,22,3
+vote_10,token,object,7,3
+vote_11,token,object,21,3
+vote_12,token,object,31,3
+vote_13,token,object,25,3
+vote_14,token,object,17,3
+vote_15,token,object,28,3
+vote_16,token,object,104,3
